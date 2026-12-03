@@ -4,7 +4,7 @@
   const OL = 'stroke="#2a1b3d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"';
 
   function hat(x, y, rot, s) {
-    return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
+    return `<g class="xmas" transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
       <path d="M-34 6 Q-10 -60 30 -44 Q8 -30 26 6 Z" fill="#e0483e" ${OL}/>
       <circle cx="32" cy="-44" r="10" fill="#fff" ${OL}/>
       <rect x="-40" y="-2" width="72" height="16" rx="8" fill="#fff" ${OL}/>
@@ -102,9 +102,9 @@
         <rect x="70" y="170" width="24" height="28" rx="8"/><rect x="106" y="170" width="24" height="28" rx="8"/>
       </g>
       <path d="M48 100 Q24 104 20 84 L22 58" fill="none" stroke="#2a1b3d" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M48 100 Q24 104 20 84 L22 58" fill="none" stroke="#5cc24a" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M48 100 Q24 104 20 84 L22 58" fill="none" class="tube" stroke="#5cc24a" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M152 100 Q176 104 180 84 L178 58" fill="none" stroke="#2a1b3d" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M152 100 Q176 104 180 84 L178 58" fill="none" stroke="#5cc24a" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M152 100 Q176 104 180 84 L178 58" fill="none" class="tube" stroke="#5cc24a" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
       <ellipse cx="30" cy="80" rx="13" ry="11" fill="#6fd65c" ${OL}/>
       <ellipse cx="170" cy="80" rx="13" ry="11" fill="#6fd65c" ${OL}/>
       <path d="M24 80 Q30 74 36 80 M164 80 Q170 74 176 80" fill="none" stroke="#3e9a34" stroke-width="3" stroke-linecap="round"/>
@@ -132,36 +132,40 @@
       <path d="M137 -4 L150 -2" ${OL} stroke-width="3"/>
       <circle cx="141" cy="-20" r="2.2" fill="#2a1b3d"/><circle cx="149" cy="-19" r="2.2" fill="#2a1b3d"/>
       <path d="M141 -14 Q145 -11 149 -14" fill="none" stroke="#2a1b3d" stroke-width="2.5" stroke-linecap="round"/>
+      ${hat(146, -27, 12, 0.32)}
     </svg>`
   };
 
   // From the triangle-headed creature with a curly antenna (English test).
   C.antenna = {
-    name: "Captain Curl", from: "the triangle-head with the curly antenna",
-    bio: "Captain Curl's antenna picks up every capital letter and period in a sentence. SWAG detector on!",
+    name: "Captain Curl", from: "the upside-down triangle head with the curly antenna and the big fist",
+    bio: "Captain Curl's curly antenna picks up every capital letter and period in a sentence. SWAG detector on!",
     svg: `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-      <path d="M100 40 Q96 20 108 16 Q122 14 120 28 Q118 38 108 34 Q102 30 108 26" fill="none" ${OL}/>
-      <circle cx="108" cy="26" r="0" />
-      <path d="M100 42 L160 140 Q100 156 40 140 Z" fill="#e0483e" ${OL}/>
-      <path d="M100 42 L120 76 L80 76 Z" fill="#ff7b6e" opacity=".55"/>
-      <rect x="64" y="140" width="72" height="34" rx="14" fill="#ffd25e" ${OL}/>
-      <path d="M74 174 L70 190 M126 174 L130 190" ${OL}/>
-      <path d="M58 128 Q30 120 26 100" fill="none" ${OL}/>
-      <circle cx="24" cy="94" r="11" fill="#ffd25e" ${OL}/>
-      <path d="M142 128 Q172 132 176 150" fill="none" ${OL}/>
-      <circle cx="177" cy="156" r="9" fill="#ffd25e" ${OL}/>
-      ${eye(86, 108, 11, 2)}${eye(116, 108, 11, -2)}
-      <path d="M86 128 Q101 138 116 128" fill="none" ${OL}/>
-      <path d="M58 140 Q100 150 142 140" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="2 10" stroke-linecap="round"/>
-      <circle cx="114" cy="22" r="7" fill="#ffd25e" ${OL}/>
+      <path d="M100 40 Q94 22 104 14 Q116 8 120 18 Q122 28 112 28 Q106 26 110 20" fill="none" ${OL}/>
+      <ellipse cx="100" cy="166" rx="34" ry="24" fill="#ffd25e" ${OL}/>
+      <path d="M84 186 L80 198 M116 186 L120 198" ${OL}/>
+      <path d="M44 96 Q22 104 24 126" fill="none" stroke="#2a1b3d" stroke-width="12" stroke-linecap="round"/>
+      <path d="M44 96 Q22 104 24 126" fill="none" class="tube" stroke="#ffd25e" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="24" cy="134" r="13" fill="#ffd25e" ${OL}/>
+      <path d="M17 130 L31 130 M17 136 L31 136" ${OL} stroke-width="3"/>
+      <path d="M156 96 Q178 90 180 70" fill="none" stroke="#2a1b3d" stroke-width="12" stroke-linecap="round"/>
+      <path d="M156 96 Q178 90 180 70" fill="none" class="tube" stroke="#ffd25e" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="180" cy="64" r="9" fill="#ffd25e" ${OL}/>
+      <path d="M30 42 L170 42 L100 160 Z" fill="#e0483e" ${OL}/>
+      <path d="M44 50 L156 50 L144 70 L56 70 Z" fill="#ff7b6e" opacity=".5"/>
+      ${eye(78, 74, 11, 2)}${eye(122, 74, 11, -2)}
+      <path d="M86 102 L114 102 L100 136 Z" fill="#7a1f3d" ${OL}/>
+      <path d="M88 104 L92 112 L96 104 L100 112 L104 104 L108 112 L112 104" fill="#fff" stroke="#2a1b3d" stroke-width="2" stroke-linejoin="round"/>
+      <circle cx="110" cy="20" r="0"/>
+      ${hat(56, 40, -20, 0.6)}
     </svg>`
   };
 
   // From the big round creature with zigzag fur (drawn sideways in the notebook).
   C.fuzzball = {
-    name: "Fuzzle", from: "the big round creature with zigzag fur",
-    bio: "Fuzzle is soft, kind and always the first to say sorry. Hugs are its superpower.",
-    svg: `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    name: "Fuzzle", from: "the big creature in a tall top hat with zigzag fur",
+    bio: "Fuzzle is soft, kind and always the first to say sorry. It never takes off its tall top hat. Hugs are its superpower.",
+    svg: `<svg viewBox="0 -24 200 224" xmlns="http://www.w3.org/2000/svg">
       <path d="${(() => {
         let d = ""; const n = 26;
         for (let i = 0; i <= n; i++) {
@@ -175,9 +179,16 @@
       <ellipse cx="68" cy="126" rx="9" ry="6" fill="#ff8fc0" opacity=".7"/><ellipse cx="134" cy="126" rx="9" ry="6" fill="#ff8fc0" opacity=".7"/>
       <path d="M86 130 Q101 146 116 130" fill="#7a1f3d" ${OL}/>
       <path d="M60 176 L56 192 M140 176 L144 192" ${OL}/>
-      <path d="M40 150 Q70 170 100 160 Q130 170 160 150" fill="none" stroke="#4aa53c" stroke-width="10" stroke-linecap="round"/>
-      <path d="M40 150 Q70 170 100 160 Q130 170 160 150" fill="none" stroke="#e0483e" stroke-width="10" stroke-linecap="round" stroke-dasharray="10 12"/>
-      ${hat(104, 50, -6, 0.85)}
+      <g class="xmas">
+        <path d="M40 150 Q70 170 100 160 Q130 170 160 150" fill="none" stroke="#4aa53c" stroke-width="10" stroke-linecap="round"/>
+        <path d="M40 150 Q70 170 100 160 Q130 170 160 150" fill="none" stroke="#e0483e" stroke-width="10" stroke-linecap="round" stroke-dasharray="10 12"/>
+      </g>
+      <g transform="rotate(-6 100 30)">
+        <rect x="70" y="-20" width="60" height="58" rx="5" fill="#3a2a5c" ${OL}/>
+        <rect x="70" y="20" width="60" height="11" fill="#e0483e" ${OL} stroke-width="3"/>
+        <rect x="54" y="36" width="92" height="12" rx="6" fill="#3a2a5c" ${OL}/>
+        <g class="xmas"><circle cx="118" cy="22" r="4" fill="#e0483e" ${OL} stroke-width="2"/><circle cx="124" cy="25" r="4" fill="#e0483e" ${OL} stroke-width="2"/><path d="M104 24 Q110 14 118 20 Q112 28 104 24 Z" fill="#2f9e57" ${OL} stroke-width="2"/></g>
+      </g>
     </svg>`
   };
 

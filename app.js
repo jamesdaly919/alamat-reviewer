@@ -92,19 +92,43 @@
     window.scrollTo(0, 0);
   }
 
+  // How each doodle became a character: what we kept from the drawing, then how we colored it.
+  const STORY = {
+    chomper: ["Kept his two horns, little eyes and the giant round mouth full of zigzag teeth.", "Teal body, yellow horns, and a pink swirl inside the mouth."],
+    boxbot: ["Kept the box head with angry eyes, the six arms and the long curly tail.", "Orange box, purple tail segments, and a screen for a face."],
+    sunny: ["Kept the spiky rays, the slanted eyebrows and the sneaky grin.", "Bright yellow and orange, with rosy cheeks."],
+    bigv: ["Kept the V-shaped head, the angry eyebrows, the huge flexing arms, the pecs and the worm on top.", "Green muscles, a six-pack of abs, and pink Wormy."],
+    antenna: ["Kept the upside-down triangle head, the curly antenna, the pointy toothy mouth and the big fist.", "Red head, yellow body and a fist ready to punch out wrong answers."],
+    fuzzball: ["Kept the tall top hat with its band and the big zigzag-fur body.", "Purple fur, a purple top hat and pink cheeks."],
+    dino: ["Kept the long jaw, the rows of sharp teeth and the big dark eye.", "Blue scales, a striped belly and a toothbrush."]
+  };
+
   function gallery() {
     const homeOf = k => S.filter(s => s.creature === k).map(s => s.name).join(", ");
+    const steps = k => {
+      const st = STORY[k] || ["", ""];
+      return `<div class="steps">
+        <figure class="s1"><div class="frame"><img src="art/${k}.jpg" alt="Alamat's pencil drawing of ${esc(C[k].name)}" loading="lazy"></div><figcaption><b>1. Alamat's drawing</b>Found in the margin of one of his tests.</figcaption></figure>
+        <div class="arrow" aria-hidden="true">➜</div>
+        <figure class="s2"><div class="frame">${C[k].svg}</div><figcaption><b>2. Trace the shapes</b>${esc(st[0])}</figcaption></figure>
+        <div class="arrow" aria-hidden="true">➜</div>
+        <figure class="s3"><div class="frame">${C[k].svg}</div><figcaption><b>3. Add color</b>${esc(st[1])}</figcaption></figure>
+        <div class="arrow" aria-hidden="true">➜</div>
+        <figure class="s4"><div class="frame">${C[k].svg}</div><figcaption><b>4. Christmas makeover</b>Christmas trimmings for December, like a Santa hat, holly or a garland.</figcaption></figure>
+      </div>`;
+    };
     app.innerHTML = `
       <h2 class="title-white">Alamat's Creature Crew</h2>
-      <p class="sub-white">Every creature here started as one of Alamat's pencil doodles on his tests.</p>
-      <div class="gallery">${Object.keys(C).map(k => `
-        <div class="card" style="--tint:#ffffff">
-          <div class="art">${C[k].svg}</div>
-          <h3>${esc(C[k].name)}</h3>
+      <p class="sub-white">Every creature here started as one of Alamat's pencil doodles on his tests. Here's how each one came to life.</p>
+      <div class="story">${Object.keys(C).map(k => `
+        <article class="card storycard">
+          <div class="storyhead">
+            <div><h3>${esc(C[k].name)}</h3><div class="from">From ${esc(C[k].from)}.</div></div>
+            <span class="guidetag">Guide for: ${esc(homeOf(k) || "everyone")}</span>
+          </div>
           <div>${esc(C[k].bio)}</div>
-          <div class="from">Drawn from ${esc(C[k].from)}.</div>
-          <div class="meta"><span>Guide for: ${esc(homeOf(k) || "everyone")}</span></div>
-        </div>`).join("")}
+          ${steps(k)}
+        </article>`).join("")}
       </div>
       <div class="row"><button class="btn" id="back">Back to subjects</button></div>`;
     document.getElementById("back").onclick = home;

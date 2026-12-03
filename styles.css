@@ -128,6 +128,31 @@ button { font: inherit; cursor: pointer; }
 .title-white { color: #fff; text-align: center; font-size: 2.2rem; }
 .sub-white { color: #cfe0ff; text-align: center; margin: 6px 0 0; }
 
+/* creature story */
+.story { display: grid; gap: 18px; margin-top: 18px; }
+.storycard:hover { transform: none; }
+.storyhead { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; flex-wrap: wrap; }
+.guidetag { background: var(--gold); border: 3px solid var(--ink); border-radius: 999px; padding: 3px 12px; font-weight: 800; font-size: .9rem; }
+.steps { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr; gap: 8px; align-items: start; margin-top: 10px; }
+.steps figure { margin: 0; }
+.steps .frame { aspect-ratio: 1; border: 3px solid var(--ink); border-radius: 14px; overflow: hidden; display: grid; place-items: center; background: #fff; }
+.steps .frame img { width: 100%; height: 100%; object-fit: contain; background: #f4f1ea; }
+.steps .frame svg { width: 92%; height: 92%; }
+.steps .s3 .frame { background: #fff6e0; }
+.steps .s4 .frame { background: radial-gradient(circle at 50% 30%, #2a4a80, var(--night)); }
+.steps figcaption { font-size: .85rem; color: var(--muted); margin-top: 6px; line-height: 1.3; }
+.steps figcaption b { display: block; color: var(--ink); font-family: "Baloo 2", sans-serif; font-size: 1rem; }
+.steps .arrow { align-self: center; margin-top: -40px; font-size: 1.4rem; color: var(--red); font-weight: 800; }
+.steps .s2 .xmas, .steps .s3 .xmas { display: none; }
+.steps .s2 svg [fill]:not([fill="#2a1b3d"]):not([fill="none"]) { fill: #fff; }
+.steps .s2 svg [stroke]:not([stroke="#2a1b3d"]):not(.tube) { stroke: #2a1b3d; stroke-width: 2.5px; }
+.steps .s2 svg .tube { stroke: #fff; }
+.steps .s2 svg [opacity] { opacity: 0; }
+@media (max-width: 720px) {
+  .steps { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .steps .arrow { display: none; }
+}
+
 .foot { position: relative; z-index: 2; text-align: center; color: #8fa6cf; font-size: .85rem; padding: 18px 0 28px; }
 
 @media (max-width: 640px) {
