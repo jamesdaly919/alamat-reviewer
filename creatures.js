@@ -95,22 +95,43 @@
 
   // From the giant V-headed monster with the little worm friend on top (Math patterns scene).
   C.bigv = {
-    name: "Big V & Wormy", from: "the giant V-head monster and the worm riding on it",
-    bio: "Big V is huge but gentle and loves plants. Wormy rides on top and shouts science facts.",
-    svg: `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-      <path d="M40 182 L40 150 Q40 128 64 126 L136 126 Q160 128 160 150 L160 182 Z" fill="#3e9a34" ${OL}/>
-      <circle cx="80" cy="158" r="4" fill="#2a1b3d"/><circle cx="120" cy="158" r="4" fill="#2a1b3d"/>
-      <path d="M36 36 Q60 30 76 52 L100 70 L124 52 Q140 30 164 36 Q172 90 148 124 Q124 146 100 146 Q76 146 52 124 Q28 90 36 36 Z" fill="#5cc24a" ${OL}/>
-      <path d="M52 60 Q60 80 54 100 M148 60 Q140 80 146 100" fill="none" stroke="#3e9a34" stroke-width="5" stroke-linecap="round"/>
-      <path d="M66 82 L88 92 M134 82 L112 92" ${OL}/>
-      ${eye(80, 100, 10, 2)}${eye(120, 100, 10, -2)}
-      <path d="M78 122 Q100 138 122 122" fill="#fff" ${OL}/>
-      <path d="M140 52 Q146 30 142 14 Q140 2 150 2 Q162 4 158 18 Q152 34 152 50" fill="#ff9bb0" ${OL}/>
-      <path d="M142 26 L156 28 M144 38 L154 40" ${OL} stroke-width="3"/>
-      <circle cx="148" cy="8" r="2.2" fill="#2a1b3d"/><circle cx="156" cy="9" r="2.2" fill="#2a1b3d"/>
-      <path d="M148 14 Q152 17 156 14" fill="none" stroke="#2a1b3d" stroke-width="2.5" stroke-linecap="round"/>
-      <path d="M44 34 Q50 14 70 20 Q66 30 76 40" fill="#e0483e" ${OL}/>
-      <circle cx="44" cy="30" r="7" fill="#fff" ${OL}/>
+    name: "Big V & Wormy", from: "the giant muscly V-head guy and the worm riding on his head",
+    bio: "Big V is the strongest creature in the crew. He flexes his muscles and does push-ups between science facts. Wormy rides on top and cheers him on.",
+    svg: `<svg viewBox="0 -14 200 214" xmlns="http://www.w3.org/2000/svg">
+      <g fill="#3e9a34" ${OL}>
+        <rect x="70" y="170" width="24" height="28" rx="8"/><rect x="106" y="170" width="24" height="28" rx="8"/>
+      </g>
+      <path d="M48 100 Q24 104 20 84 L22 58" fill="none" stroke="#2a1b3d" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M48 100 Q24 104 20 84 L22 58" fill="none" stroke="#5cc24a" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M152 100 Q176 104 180 84 L178 58" fill="none" stroke="#2a1b3d" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M152 100 Q176 104 180 84 L178 58" fill="none" stroke="#5cc24a" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="30" cy="80" rx="13" ry="11" fill="#6fd65c" ${OL}/>
+      <ellipse cx="170" cy="80" rx="13" ry="11" fill="#6fd65c" ${OL}/>
+      <path d="M24 80 Q30 74 36 80 M164 80 Q170 74 176 80" fill="none" stroke="#3e9a34" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="22" cy="52" r="11" fill="#5cc24a" ${OL}/><circle cx="178" cy="52" r="11" fill="#5cc24a" ${OL}/>
+      <path d="M16 50 L28 50 M172 50 L184 50" ${OL} stroke-width="3"/>
+      <path d="M44 96 Q100 82 156 96 L136 166 L64 166 Z" fill="#5cc24a" ${OL}/>
+      <path d="M58 104 Q78 94 98 104 L98 124 Q78 134 62 122 Z" fill="#6fd65c" ${OL}/>
+      <path d="M142 104 Q122 94 102 104 L102 124 Q122 134 138 122 Z" fill="#6fd65c" ${OL}/>
+      <circle cx="80" cy="118" r="2.6" fill="#2a1b3d"/><circle cx="120" cy="118" r="2.6" fill="#2a1b3d"/>
+      <g fill="#6fd65c" stroke="#2a1b3d" stroke-width="3">
+        <rect x="86" y="130" width="13" height="9" rx="4"/><rect x="101" y="130" width="13" height="9" rx="4"/>
+        <rect x="86" y="141" width="13" height="9" rx="4"/><rect x="101" y="141" width="13" height="9" rx="4"/>
+        <rect x="87" y="152" width="12" height="9" rx="4"/><rect x="101" y="152" width="12" height="9" rx="4"/>
+      </g>
+      <path d="M70 140 Q76 150 72 160 M130 140 Q124 150 128 160" fill="none" stroke="#3e9a34" stroke-width="4" stroke-linecap="round"/>
+      <path d="M62 162 L138 162 L134 180 L104 180 L100 172 L96 180 L66 180 Z" fill="#e0483e" ${OL}/>
+      <rect x="60" y="158" width="80" height="10" rx="5" fill="#fff" ${OL} stroke-width="3"/>
+      <path d="M50 4 Q64 0 76 18 L100 34 L124 18 Q136 0 150 4 Q156 48 136 74 Q120 92 100 92 Q80 92 64 74 Q44 48 50 4 Z" fill="#5cc24a" ${OL}/>
+      <path d="M62 24 Q66 40 62 54 M138 24 Q134 40 138 54" fill="none" stroke="#3e9a34" stroke-width="4" stroke-linecap="round"/>
+      <path d="M70 40 L90 50 M130 40 L110 50" ${OL}/>
+      ${eye(82, 58, 9, 2)}${eye(118, 58, 9, -2)}
+      <path d="M80 74 Q100 88 120 74 Z" fill="#fff" ${OL}/>
+      <path d="M90 76 L90 81 M100 77 L100 84 M110 76 L110 81" stroke="#2a1b3d" stroke-width="2.5"/>
+      <path d="M134 10 Q140 -6 136 -18 Q134 -28 144 -28 Q156 -26 152 -12 Q148 0 148 10" fill="#ff9bb0" ${OL}/>
+      <path d="M137 -4 L150 -2" ${OL} stroke-width="3"/>
+      <circle cx="141" cy="-20" r="2.2" fill="#2a1b3d"/><circle cx="149" cy="-19" r="2.2" fill="#2a1b3d"/>
+      <path d="M141 -14 Q145 -11 149 -14" fill="none" stroke="#2a1b3d" stroke-width="2.5" stroke-linecap="round"/>
     </svg>`
   };
 
