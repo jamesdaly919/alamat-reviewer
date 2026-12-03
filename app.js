@@ -155,9 +155,29 @@
     ask();
   }
 
-  function guideFor(q) {
+  function guideKey(q) {
     const s = S.find(x => x.id === q.sid);
-    return C[(quiz.subj.id === "mix" ? s : quiz.subj).creature];
+    return (quiz.subj.id === "mix" ? s : quiz.subj).creature;
+  }
+  const guideFor = q => C[guideKey(q)];
+
+  // Little particle bursts around the guide creature.
+  function burst(el, ok) {
+    const bits = ok ? ["★", "✦", "❄", "🎄", "★", "✨", "★", "🎁"] : ["💧", "?", "💧"];
+    const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) return;
+    bits.forEach((b, i) => {
+      const p = document.createElement("span");
+      p.className = "particle " + (ok ? "pgood" : "pbad");
+      p.textContent = b;
+      const a = ok ? (i / bits.length) * Math.PI * 2 : -Math.PI / 2 + (i - 1) * 0.7;
+      const d = ok ? 70 + Math.random() * 30 : 50;
+      p.style.setProperty("--dx", Math.cos(a) * d + "px");
+      p.style.setProperty("--dy", Math.sin(a) * d + "px");
+      p.style.animationDelay = (ok ? 0 : i * 0.15) + "s";
+      el.appendChild(p);
+      setTimeout(() => p.remove(), 1800);
+    });
   }
 
   function ask() {
@@ -173,7 +193,7 @@
           <div class="count">${quiz.i + 1} / ${n}</div>
         </div>
         <div class="qbody">
-          <div class="guide" id="guide">${g.svg}<div><div class="name">${esc(g.name)}</div>
+          <div class="guide c-${guideKey(q)}" id="guide"><div class="gart">${g.svg}</div><div><div class="name">${esc(g.name)}</div>
             <div class="bubble" id="say">${quiz.subj.id === "mix" ? esc(q.sname) + " question!" : (fil ? "Kaya mo 'yan!" : "You can do it!")}</div></div></div>
           <div>
             <div class="question">${esc(q.q)}</div>
@@ -201,6 +221,7 @@
     if (ok) quiz.score++; else quiz.wrong.push(q);
     const guide = document.getElementById("guide");
     guide.classList.add(ok ? "happy" : "sad");
+    burst(guide.querySelector(".gart"), ok);
     document.getElementById("say").textContent = pick(ok ? cheers[fil ? "fil" : "en"] : oops[fil ? "fil" : "en"]);
     const last = quiz.i === quiz.items.length - 1;
     document.getElementById("fb").innerHTML = `
@@ -221,7 +242,7 @@
     const msg = st === 3 ? "Perfect for Christmas! You're a star!" : st === 2 ? "Great job! Almost a full tree of stars!" : st === 1 ? "Good effort! Try again for more stars." : "Let's review and try again. You can do it!";
     app.innerHTML = `
       <div class="panel result">
-        ${g.svg}
+        <div class="guide ${st >= 2 ? "happy" : ""} c-${quiz.subj.creature}" id="rguide"><div class="gart">${g.svg}</div></div>
         <h2>${esc(quiz.subj.name)}</h2>
         <div class="bigscore">${sc} / ${n}</div>
         ${stars(st)}
@@ -233,6 +254,7 @@
         ${quiz.wrong.length ? `<div class="review"><h3>Let's review these</h3>${quiz.wrong.map(q => `
           <div class="item"><div>${esc(q.q)}</div><div class="ans">✓ ${esc(q.answer)}</div><div>${esc(q.why)}</div></div>`).join("")}</div>` : ""}
       </div>`;
+    if (st >= 2) burst(document.querySelector("#rguide .gart"), true);
     document.getElementById("again").onclick = () => start(id);
     document.getElementById("home").onclick = home;
     window.scrollTo(0, 0);
