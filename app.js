@@ -1,7 +1,7 @@
 (function () {
   const S = window.SUBJECTS, C = window.CREATURES;
   const app = document.getElementById("app");
-  const QUIZ_LEN = 10, MIX_LEN = 15;
+  const QUIZ_LEN = 15, BIG_PER = 7, BIG_LEN = 50;
   const STORE = "alamat-december-2026";
 
   // ---------- storage (best scores) ----------
@@ -68,7 +68,7 @@
         <div class="meta"><span>${s.questions.length} questions</span>${stars(b ? b.stars : 0)}</div>
       </button>`;
     }).join("");
-    const mb = best.mix;
+    const mb = best.big;
     app.innerHTML = `
       <section class="hero">
         <h1>Alamat's <span class="x">Christmas</span> Review Quest</h1>
@@ -77,10 +77,10 @@
       </section>
       <div class="grid">
         ${cards}
-        <button class="card special" data-go="mix" style="--tint:#ffcf3a33">
+        <button class="card special" data-go="big" style="--tint:#ffcf3a33">
           <div class="art mixart">${["sunny", "chomper", "boxbot"].map(k => C[k].svg).join("")}</div>
-          <h3>Noche Buena Mix</h3>
-          <div class="tag">${MIX_LEN} surprise questions from every subject</div>
+          <h3>The Big Test</h3>
+          <div class="tag">${BIG_LEN} questions from every subject, only from his real quizzes and tests</div>
           <div class="meta"><span>All subjects</span>${stars(mb ? mb.stars : 0)}</div>
         </button>
       </div>
@@ -139,10 +139,14 @@
 
   function start(id) {
     let items, subj;
-    if (id === "mix") {
-      subj = { id: "mix", name: "Noche Buena Mix", creature: "chomper", color: "#ffcf3a" };
-      const pool = S.flatMap(s => s.questions.map(q => ({ ...q, sid: s.id, sname: s.short || s.name })));
-      items = shuffle(pool).slice(0, MIX_LEN);
+    if (id === "big") {
+      subj = { id: "big", name: "The Big Test", creature: "chomper", color: "#ffcf3a" };
+      // Only questions from his actual papers (r: 1): BIG_PER from each subject, topped up to BIG_LEN.
+      const tag = s => q => ({ ...q, sid: s.id, sname: s.short || s.name });
+      const picks = S.map(s => shuffle(s.questions.filter(q => q.r).map(tag(s))));
+      items = picks.flatMap(p => p.slice(0, BIG_PER));
+      items = items.concat(shuffle(picks.flatMap(p => p.slice(BIG_PER))).slice(0, Math.max(0, BIG_LEN - items.length)));
+      items = shuffle(items);
     } else {
       subj = S.find(s => s.id === id);
       items = shuffle(subj.questions.map(q => ({ ...q, sid: subj.id }))).slice(0, QUIZ_LEN);
@@ -157,7 +161,7 @@
 
   function guideKey(q) {
     const s = S.find(x => x.id === q.sid);
-    return (quiz.subj.id === "mix" ? s : quiz.subj).creature;
+    return (quiz.subj.id === "big" ? s : quiz.subj).creature;
   }
   const guideFor = q => C[guideKey(q)];
 
@@ -194,7 +198,7 @@
         </div>
         <div class="qbody">
           <div class="guide c-${guideKey(q)}" id="guide"><div class="gart">${g.svg}</div><div><div class="name">${esc(g.name)}</div>
-            <div class="bubble" id="say">${quiz.subj.id === "mix" ? esc(q.sname) + " question!" : (fil ? "Kaya mo 'yan!" : "You can do it!")}</div></div></div>
+            <div class="bubble" id="say">${quiz.subj.id === "big" ? esc(q.sname) + " question!" : (fil ? "Kaya mo 'yan!" : "You can do it!")}</div></div></div>
           <div>
             <div class="question">${esc(q.q)}</div>
             <button class="speak" id="speak">🔊 Read to me</button>
@@ -247,6 +251,10 @@
         <div class="bigscore">${sc} / ${n}</div>
         ${stars(st)}
         <p style="font-size:1.15rem;font-weight:800">${msg}</p>
+        ${id === "big" ? `<div class="breakdown">${S.map(s => {
+          const all = quiz.items.filter(q => q.sid === s.id), miss = quiz.wrong.filter(q => q.sid === s.id).length;
+          return all.length ? `<div><b>${esc(s.short || s.name)}</b> ${all.length - miss} / ${all.length}</div>` : "";
+        }).join("")}</div>` : ""}
         <div class="row">
           <button class="btn red" id="again">Play again</button>
           <button class="btn ghost" id="home">All subjects</button>

@@ -207,3 +207,6 @@ button { font: inherit; cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+.breakdown { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 6px 0 14px; }
+.breakdown div { background: #fff6d6; border: 2px solid #f2b51c; border-radius: 12px; padding: 6px 12px; font-weight: 700; }
