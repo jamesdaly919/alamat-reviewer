@@ -84,10 +84,10 @@
           <div class="meta"><span>All subjects</span>${stars(mb ? mb.stars : 0)}</div>
         </button>
       </div>
-      <div class="row"><button class="btn ghost" data-go="gallery">Meet the creatures</button></div>`;
+      <div class="row"><button class="btn ghost" data-go="tips">📝 Exam pointers</button> <button class="btn ghost" data-go="gallery">Meet the creatures</button></div>`;
     app.querySelectorAll("[data-go]").forEach(b => b.onclick = () => {
       const g = b.dataset.go;
-      if (g === "gallery") gallery(); else start(g);
+      if (g === "gallery") gallery(); else if (g === "tips") tips(); else start(g);
     });
     window.scrollTo(0, 0);
   }
@@ -128,6 +128,25 @@
           </div>
           <div>${esc(C[k].bio)}</div>
           ${steps(k)}
+        </article>`).join("")}
+      </div>
+      <div class="row"><button class="btn" id="back">Back to subjects</button></div>`;
+    document.getElementById("back").onclick = home;
+    window.scrollTo(0, 0);
+  }
+
+  // Teachers' review pointers (window.TIPS in data.js).
+  function tips() {
+    const T = window.TIPS || [];
+    app.innerHTML = `
+      <h2 class="title-white">Exam Pointers</h2>
+      <p class="sub-white">What the teachers said to review for the second trimester exams.</p>
+      <div class="story">${T.map(t => `
+        <article class="card storycard tipcard">
+          <h3>${esc(t.title)}</h3>
+          <ul>${t.items.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
+          ${t.spam ? `<div class="spam"><b>Tamang pagsulat ng pangungusap: SPAM</b>${t.spam.map(([l, x]) => `<div><span class="big">${l}</span> ${esc(x)}</div>`).join("")}</div>` : ""}
+          ${t.note ? `<p class="tipnote">${esc(t.note)}</p>` : ""}
         </article>`).join("")}
       </div>
       <div class="row"><button class="btn" id="back">Back to subjects</button></div>`;
@@ -200,7 +219,7 @@
           <div class="guide c-${guideKey(q)}" id="guide"><div class="gart">${g.svg}</div><div><div class="name">${esc(g.name)}</div>
             <div class="bubble" id="say">${quiz.subj.id === "big" ? esc(q.sname) + " question!" : (fil ? "Kaya mo 'yan!" : "You can do it!")}</div></div></div>
           <div>
-            <div class="question">${esc(q.q)}</div>
+            ${q.p ? `<div class="passage"><b>${fil ? "Basahin:" : "Read:"}</b> ${esc(q.p)}</div>` : ""}<div class="question">${esc(q.q)}</div>
             <button class="speak" id="speak">🔊 Read to me</button>
             <div class="choices ${q.tf ? "tfrow" : ""}" style="margin-top:12px">
               ${q.order.map((c, k) => `<button class="choice" data-c="${esc(c)}">${q.tf ? "" : `<span class="key">${keys[k]}</span>`}<span>${esc(c)}</span></button>`).join("")}
@@ -210,7 +229,7 @@
         </div>
       </div>`;
     document.getElementById("quit").onclick = () => { if ("speechSynthesis" in window) speechSynthesis.cancel(); home(); };
-    document.getElementById("speak").onclick = () => speak(q.q + ". " + q.order.join(", "), fil);
+    document.getElementById("speak").onclick = () => speak((q.p ? q.p + " " : "") + q.q + ". " + q.order.join(", "), fil);
     app.querySelectorAll(".choice").forEach(b => b.onclick = () => answer(b, q));
     window.scrollTo(0, 0);
   }

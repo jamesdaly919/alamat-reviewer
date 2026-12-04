@@ -134,7 +134,32 @@ window.SUBJECTS = [
       { q: "Ang asukal ay ___.", c: ["matamis", "maalat", "maasim", "mapait"], why: "Matamis ang lasa ng asukal." },
       { q: "\"Si Kuya ay naglalaba ng damit.\" Ano ang pandiwa?", c: ["naglalaba", "Kuya", "damit", "ng"], why: "Ang naglalaba ang kilos ni Kuya." },
       { q: "\"Malinis ang aming silid-aralan.\" Ano ang pang-uri?", c: ["Malinis", "silid-aralan", "aming", "ang"], why: "Ang malinis ay naglalarawan sa silid-aralan." },
-      { q: "\"Sumayaw ang mga bata sa programa.\" Ano ang pandiwa?", c: ["Sumayaw", "bata", "programa", "mga"], why: "Ang sumayaw ang kilos ng mga bata." }
+      { q: "\"Sumayaw ang mga bata sa programa.\" Ano ang pandiwa?", c: ["Sumayaw", "bata", "programa", "mga"], why: "Ang sumayaw ang kilos ng mga bata." },
+      // Ikalawang Trimestral na Pagsusulit (review slides)
+      { r: 1, p: "Masayang naghanda si Ana at ang kaniyang pamilya para sa Pasko. Naglagay sila ng mga palamuti sa Christmas tree at naghanda ng masarap na pagkain. Nakita ni Ana ang kanilang kapitbahay na si Mang Pedro na walang handang pagkain. Naawa siya rito kaya nagbahagi ang kanilang pamilya ng pagkain. Masayang nagpasalamat si Mang Pedro. Natuwa si Ana dahil natutuhan niyang ang tunay na diwa ng Pasko ay ang pagmamahal at pagbabahagi sa kapwa.", q: "Ano ang inihanda ni Ana at ng kaniyang pamilya?", c: ["Christmas tree at pagkain","Mga laruan at damit","Mga aklat at lapis","Mga bag at sapatos"], why: "Naglagay sila ng palamuti sa Christmas tree at naghanda ng masarap na pagkain." },
+      { r: 1, p: "Masayang naghanda si Ana at ang kaniyang pamilya para sa Pasko. Naglagay sila ng mga palamuti sa Christmas tree at naghanda ng masarap na pagkain. Nakita ni Ana ang kanilang kapitbahay na si Mang Pedro na walang handang pagkain. Naawa siya rito kaya nagbahagi ang kanilang pamilya ng pagkain. Masayang nagpasalamat si Mang Pedro. Natuwa si Ana dahil natutuhan niyang ang tunay na diwa ng Pasko ay ang pagmamahal at pagbabahagi sa kapwa.", q: "Sino ang kanilang kapitbahay?", c: ["Mang Pedro","Mang Jose","Mang Ben","Mang Tonyo"], why: "Ang kapitbahay nila ay si Mang Pedro." },
+      { r: 1, p: "Masayang naghanda si Ana at ang kaniyang pamilya para sa Pasko. Naglagay sila ng mga palamuti sa Christmas tree at naghanda ng masarap na pagkain. Nakita ni Ana ang kanilang kapitbahay na si Mang Pedro na walang handang pagkain. Naawa siya rito kaya nagbahagi ang kanilang pamilya ng pagkain. Masayang nagpasalamat si Mang Pedro. Natuwa si Ana dahil natutuhan niyang ang tunay na diwa ng Pasko ay ang pagmamahal at pagbabahagi sa kapwa.", q: "Paano nila tinulungan si Mang Pedro?", c: ["Nagbahagi sila ng pagkain.","Binigyan nila siya ng laruan.","Inanyayahan nila siyang maglaro.","Binigyan nila siya ng damit."], why: "Walang handang pagkain si Mang Pedro kaya nagbahagi sila ng pagkain." },
+      { r: 1, p: "Masayang naghanda si Ana at ang kaniyang pamilya para sa Pasko. Naglagay sila ng mga palamuti sa Christmas tree at naghanda ng masarap na pagkain. Nakita ni Ana ang kanilang kapitbahay na si Mang Pedro na walang handang pagkain. Naawa siya rito kaya nagbahagi ang kanilang pamilya ng pagkain. Masayang nagpasalamat si Mang Pedro. Natuwa si Ana dahil natutuhan niyang ang tunay na diwa ng Pasko ay ang pagmamahal at pagbabahagi sa kapwa.", q: "Ano ang tunay na diwa ng Pasko mula sa kuwento?", c: ["Pagmamahal at pagbabahagi sa kapwa","Pagtanggap ng maraming regalo","Pagkakaroon ng bagong damit","Pagpapalamuti ng bahay"], why: "Natutuhan ni Ana na ang diwa ng Pasko ay pagmamahal at pagbabahagi sa kapwa." },
+      { r: 1, q: "Anong kategorya ng pangngalan ang mga salitang ito: aso, kalabaw, kabayo, pusa?", c: ["hayop","bagay","lugar","pangyayari"], why: "Lahat sila ay hayop." },
+      { r: 1, q: "Aling pangungusap ang may pangngalang tumutukoy sa pangyayari?", c: ["May paligsahan sa paaralan.","Ang bata ay mabait.","Masarap ang mangga.","Malinis ang aming silid."], why: "Ang paligsahan ay isang pangyayari." },
+      { r: 1, q: "Aling salita ang halimbawa ng pangngalang Pantangi?", c: ["Maynila","guro","simbahan","kaibigan"], why: "Ang Maynila ay tiyak na pangalan ng lugar, kaya nagsisimula ito sa malaking titik." },
+      { r: 1, q: "Aling pangngalan ang dapat isulat nang tama mula sa pangungusap: \"Masayang nagdiwang ng pasko ang pamilya ni ana.\"", c: ["Ana","masaya","pamilya","nagdiwang"], why: "Ang Ana ay pangngalang pantangi kaya dapat itong isulat sa malaking titik." },
+      { r: 1, q: "Alin sa sumusunod ang halimbawa ng pangngalang kongkreto?", c: ["lapis","katapatan","saya","kabaitan"], why: "Ang lapis ay nakikita at nahahawakan." },
+      { r: 1, q: "Alin sa sumusunod ang halimbawa ng pangngalang di-kongkreto na tumutukoy sa damdamin o kaisipan?", c: ["lungkot","mesa","paaralan","damit"], why: "Ang lungkot ay damdamin. Hindi ito nahahawakan." },
+      { r: 1, q: "Alin sa mga pangungusap ang may salitang lansakan na tumutukoy sa pangkat o kalipunan ng mga tao?", c: ["Ang pamilya ni Ana ay sama-samang kumain.","Si Lito ay bumili ng tinapay.","Ang mga guro ay nagtuturo sa silid-aralan.","Ang ibon ay lumipad sa puno."], why: "Ang pamilya ay isang pangkat ng mga tao." },
+      { r: 1, q: "Aling panghalip ang angkop ipalit sa may salungguhit? \"ANG MGA MAG-AARAL ay naghanda ng mga regalo para sa Pasko.\"", c: ["Sila","Ako","Siya","Tayo"], why: "Marami ang mag-aaral, kaya Sila." },
+      { r: 1, q: "Aling panghalip ang angkop ipalit sa may salungguhit? \"SI ATE MARIA ay nagbalot ng mga regalo.\"", c: ["Siya","Kami","Kayo","Sila"], why: "Isang tao si Ate Maria, kaya Siya." },
+      { r: 1, q: "Aling panghalip ang angkop ipalit sa may salungguhit? \"SI MARK AT IKAW ay kakanta sa programa.\"", c: ["Kayo","Sila","Kami","Tayo"], why: "Ikaw at isa pang tao ay Kayo." },
+      { r: 1, q: "Basahin ang usapan. Mia: \"Saan ka pupunta?\" Ana at Ella: \"Pupunta kami sa simbahan.\" Bakit ginamit nina Ana at Ella ang salitang \"kami\" sa kanilang sagot?", c: ["dahil sila lamang ang tinutukoy","dahil kasama nila ang kausap","dahil kasama nila ang lahat ng tao","dahil ang tinutukoy ay ang kanilang pamilya"], why: "Ang kami ay ang nagsasalita at ang kasama niya, hindi kasama ang kausap (si Mia)." },
+      { r: 1, q: "Aling pang-uri ang angkop gamitin sa pangungusap? \"___ ang regalo na natanggap ni Ana mula sa kaniyang nanay.\"", c: ["Makulay","Maasim","Maingay"], why: "Ang regalo ay maaaring makulay. Hindi maasim o maingay ang regalo." },
+      { r: 1, q: "Aling pang-uri ang angkop gamitin sa pangungusap? \"Siya ay isang batang ___ dahil palagi siyang tumutulong sa kaniyang mga kaklase.\"", c: ["matulungin","tamad","makulit","magulo"], why: "Ang palaging tumutulong ay matulungin." },
+      { r: 1, q: "Aling pangungusap ang gumagamit ng tamang pang-uri?", c: ["Si Liza ay may pulang bag.","Si Liza ay naglalaro sa bakuran.","Si Liza ay kumain ng tinapay.","Si Liza ay nagpunta sa paaralan."], why: "Ang pula ay naglalarawan sa bag. Ang iba ay may pandiwa." },
+      { r: 1, q: "Aling pandiwa ang tamang gamitin upang mabuo ang pangungusap? \"Si Nanay ay ___ ng mga regalo para sa mga bata.\"", c: ["nagbalot","nagwalis","nagbasa","nagdilig"], why: "Ang regalo ay binabalot." },
+      { r: 1, q: "Aling pangungusap ang may angkop na pandiwang ginamit?", c: ["Si Ben ay kumanta sa programa.","Si Ben ay masipag na bata.","Si Ben ay mabait sa lahat.","Si Ben ay may bagong sapatos."], why: "Ang kumanta ay kilos o pandiwa." },
+      { r: 1, q: "Larawan: magkakaibigang naglalaro ng basketball. Aling pangungusap ang gumamit ng tamang pandiwa kaugnay ng larawan?", c: ["Naglalaro ng bola ang magkakaibigan.","Nagluluto ng pagkain ang mga bata.","Nagdidilig ng halaman si Tatay.","Nagbabasa ng kuwento si Nanay."], why: "Sa larawan, naglalaro ng bola ang magkakaibigan." },
+      { q: "Alin ang pangungusap na PAKIUSAP?", c: ["Pakiabot po ang aking lapis.", "Iabot mo ang lapis.", "Isara mo ang pinto.", "Kunin mo ang aklat."], why: "Ang pakiusap ay magalang at gumagamit ng paki- o po." },
+      { q: "Alin ang pangungusap na PAUTOS?", c: ["Isara mo ang pinto.", "Pakisara po ang pinto.", "Maaari po bang isara ang pinto?", "Pakiabot po ang aklat."], why: "Ang pautos ay nag-uutos nang tuwiran, walang paki- o po." },
+      { q: "Aling pantukoy ang ginagamit sa pangalan ng DALAWA O HIGIT pang tao?", c: ["Sina", "Si", "Ang", "Ang mga"], why: "Sina ang pantukoy para sa dalawa o higit pang pangalan ng tao, gaya ng Sina Ana at Ella." }
     ]
   },
   {
@@ -390,7 +415,33 @@ window.SUBJECTS = [
       { r: 1, q: "Sa Araw ng mga Bayani, nagkaroon ng programa sa paaralan. Aling gawain ang nagpapakita ng pagmamahal sa bayan?", c: ["Paggalang sa watawat at pakikiisa sa programa.", "Pag-iwas sa lahat ng gawain.", "Pagsira sa mga palamuti ng paaralan.", "Pagtapon ng basura sa bakuran."], why: "Ang paggalang sa watawat ay pagmamahal sa bayan." },
       { r: 1, q: "Nagsasalo-salo ang pamilya ni Marco. May dumating na kamag-anak na wala pang pagkain. Ano ang pinakamainam na gawin?", c: ["Anyayahan siyang kumain at makisalo.", "Sabihing sa susunod na lamang siya kumain.", "Ipagpatuloy ang pagkain nang hindi siya pinapansin.", "Itago ang natitirang pagkain."], why: "Ang mabuting Pilipino ay nag-aanyaya sa salo-salo." },
       { r: 1, q: "Nais sumama ni Joshua sa Simbang Gabi kasama ang pamilya, pero may pagsusulit siya kinabukasan. Ano ang pinakamainam niyang gawin?", c: ["Ayusin ang oras sa pag-aaral at pagsama sa pamilya.", "Makipag-away upang hindi makasama.", "Hindi na pansinin ang kaniyang pamilya.", "Maglaro buong gabi at huwag nang mag-aral."], why: "Hatiin nang maayos ang oras para sa pag-aaral at pamilya." },
-      { r: 1, q: "Sa Bagong Taon, may nakatatandang kapitbahay na walang kasama. Alin ang pinakamagandang pasiya?", c: ["Anyayahan siyang makisalo sa pagdiriwang.", "Sabihing hindi siya kabilang sa inyong pamilya.", "Isara ang pinto upang hindi siya makalapit.", "Ipagdiwang ang Bagong Taon nang hindi siya pinapansin."], why: "Ang pag-aanyaya ay pagpapahalaga sa kapwa at sa tradisyon." }
+      { r: 1, q: "Sa Bagong Taon, may nakatatandang kapitbahay na walang kasama. Alin ang pinakamagandang pasiya?", c: ["Anyayahan siyang makisalo sa pagdiriwang.", "Sabihing hindi siya kabilang sa inyong pamilya.", "Isara ang pinto upang hindi siya makalapit.", "Ipagdiwang ang Bagong Taon nang hindi siya pinapansin."], why: "Ang pag-aanyaya ay pagpapahalaga sa kapwa at sa tradisyon." },
+      // Balik-aral #1 at #2 para sa Ikalawang Trimester
+      { r: 1, q: "Alin ang tamang paliwanag sa salitang kultura?", c: ["Ang paraan ng pamumuhay ng mga tao sa isang komunidad.","Ang lahat ng likas na yaman katulad ng mga halaman, hayop, ilog at mga bundok."], why: "Ang kultura ay ang paraan ng pamumuhay ng mga tao. Ang halaman, hayop, ilog at bundok ay likas na yaman." },
+      { r: 1, q: "Alin ang tamang paglalarawan sa kultura?", c: ["Larawan ng mga taong nagsasaka, nangingisda, nagtitinda at nagtatrabaho sa opisina","Larawan ng agila, talon, palayan at kalabaw"], why: "Ang hanapbuhay at gawain ng mga tao ay bahagi ng kultura." },
+      { r: 1, q: "Alin sa mga sumusunod ang nagpapakita ng kultura ng mga Pilipino?", c: ["Isang palayok at mangkok ng ulam na may sabaw, gaya ng sinigang","Isang plato ng spaghetti with meatballs"], why: "Ang ulam na may sabaw gaya ng sinigang ay pagkaing Pilipino." },
+      { r: 1, q: "Bakit gumagamit tayo ng \"po\" at \"opo\" kapag nakikipag-usap sa nakatatanda?", c: ["Ito ay isang kaugalian na mga Pilipino lamang ang gumagamit.","Ito ay isang tradisyon ng mga Pilipinong nakasanayan na."], why: "Ayon sa sagot ng guro, ang po at opo ay kaugaliang Pilipino lamang ang gumagamit." },
+      { r: 1, q: "Alin sa mga larawan ang nagpapakilala ng kultura ng mga Pilipino?", c: ["Isang malaking pamilyang sama-samang kumakain sa mesa (salo-salo)","Isang batang tumatakbo kasama ang kaniyang aso"], why: "Ang salo-salo ng pamilya ay kulturang Pilipino." },
+      { r: 1, q: "Alin ang tamang pangkat na tumutukoy sa paraan ng pamumuhay ng mga tao sa komunidad?", c: ["Pagsasayaw ng tinikling, pag-awit at pagdarasal","Pagtulog sa kama at paglalaro sa labas"], why: "Ang tinikling, pag-awit at pagdarasal ay bahagi ng kultura." },
+      { r: 1, q: "May bagong kaklase na mula sa ibang lalawigan at iba ang kaniyang wika at pananamit. Ano ang PINAKAMABUTING gawin upang ipakita ang pagpapahalaga sa kaniyang kultura?", c: ["Makipagkaibigan sa kaniya at igalang ang kaniyang mga uri ng pananamit at wika.","Hayaan lamang siya at huwag kausapin."], why: "Igalang ang kultura ng iba." },
+      { r: 1, q: "Alin ang tamang paglalarawan sa kulturang materyal?", c: ["Ito ay nakikita, nahahawakan at gawa ng tao.","Ito ay nakikita, naririnig, nararamdaman pero hindi nahahawakan."], why: "Ang kulturang materyal ay nahahawakan." },
+      { r: 1, q: "Alin ang kulturang materyal?", c: ["Bahay, damit, laptop at cellphone","Isang pamilyang sama-samang umaawit"], why: "Ang bahay, damit at gadget ay nahahawakan at gawa ng tao." },
+      { r: 1, q: "Alin ang HINDI tamang pangkat ng kulturang materyal?", c: ["Lechon, kompyuter at mga ideya o kaisipan","Mga aklat, kama at kalan"], why: "Ang ideya o kaisipan ay hindi nahahawakan, kaya hindi ito kulturang materyal." },
+      { r: 1, q: "May bisitang turista mula sa ibang bansa ang pamilya ni Elijah at gusto nilang matikman ang tradisyonal na pagkaing Pilipino. Alin ang PINAKAMAINAM na irekomenda nina Elijah?", c: ["Sinigang at Lechon, dahil ito ay nagpapakilala ng lasa ng pagkaing Pilipino.","French fries at burger, dahil ito ang sikat sa buong mundo."], why: "Ang sinigang at lechon ay pagkaing Pilipino." },
+      { r: 1, q: "Alin ang tamang paglalarawan sa kulturang di-materyal?", c: ["Ito ay nakikita, naririnig, nararamdaman pero hindi nahahawakan.","Ito ay gawa ng Diyos."], why: "Ang di-materyal ay hindi nahahawakan." },
+      { r: 1, q: "Alin ang kulturang di-materyal?", c: ["Isang pamilyang nagdarasal sa simbahan","Isang kuwarto na may kama, lampara at aparador"], why: "Ang pagdarasal ay paniniwala at gawain, hindi bagay." },
+      { r: 1, q: "Nais nina Karl at John na ipakita ang kulturang di-materyal ng mga Pilipino sa kanilang mga kaklase. Alin ang dapat nilang gawin?", c: ["Magpakita ng pagmamano at paggamit ng po at opo.","Magdala ng mga laruan."], why: "Ang pagmamano at po at opo ay kaugalian, hindi bagay." },
+      { r: 1, q: "Alin ang pagdiriwang na nagpapakilala ng kultura ng Mandaluyong?", c: ["Lavandero Festival","Pasko"], why: "Ang Lavandero Festival ay pista ng Mandaluyong." },
+      { r: 1, q: "Alin ang nagpapatunay na umunlad ang kabuhayan at kultura ng Mandaluyong?", c: ["Larawan ng matataas na gusali sa lungsod","Larawan ng mga mangingisdang naghahagis ng lambat mula sa bangka"], why: "Ang matataas na gusali ay tanda ng pag-unlad." },
+      { r: 1, q: "Dati, ang mga pamilya sa Mandaluyong ay sa maliliit na tindahan lamang namimili at sa tabi ng kalsada naglalaro. Ngayon, dahil sa Ortigas Business Center, Greenfield District at malalaking malls, marami nang pamilya ang sa mall nagpapalipas ng oras, kumakain sa restawran at namamalengke. Paano nabago ng mga shopping mall at hotel ang kulturang pampamilya sa Mandaluyong?", c: ["Naging bago at modernong pasyalan ng pamilya ang mga mall at hotel para sa bonding, pamimili at paglilibang.","Hindi na nag-uusap ang mga magkakatrabaho sa Ortigas Center."], why: "Ang mall at hotel ang naging bagong pasyalan ng pamilya." },
+      { r: 1, q: "Alin ang bahagi ng kultura na nanatili at hindi nagbago?", c: ["Kaugalian katulad ng pagmamano at paggamit ng po at opo.","Mga sasakyan katulad ng electric cars at hybrid cars."], why: "Ginagawa pa rin natin ang pagmamano at po at opo." },
+      { r: 1, q: "May eksibit sa paaralan tungkol sa pagkakakilanlan ng Mandaluyong. Sabi ni Jack: \"Mas maganda kung mga bagong gadgets at modernong kotse lang ipakita natin dahil mas sikat ang mga ito sa ating lungsod.\" Sabi ni Carlo: \"Dapat nating isama ang mga lumang larawan, mga katutubong laro, at ang kasaysayan ng ating komunidad para hindi natin ito malimutan.\" Sino ang mas nagpapakita ng pagpapahalaga sa kulturang pagkakakilanlan ng komunidad?", c: ["Si Carlo, dahil ang tunay na pagkakakilanlan ng komunidad ay nakasalalay sa pag-alala at pagpapahalaga sa ating pinagmulan at kultura habang umuunlad ang lungsod.","Parehong mali sina Jack at Carlo."], why: "Inaalala ni Carlo ang pinagmulan at kasaysayan ng komunidad." },
+      { r: 1, q: "Ano ang pagkakatulad ng Via Crucis ng Barangay Namayan at ng Senakulo sa Barangka?", c: ["Pareho itong mga tradisyong nagpapakita ng pananampalataya at pag-alala sa paghihirap ni Hesus.","Pareho itong ginaganap tuwing Pasko upang magbigay ng regalo."], why: "Ginugunita ng dalawa ang paghihirap ni Hesus." },
+      { r: 1, q: "Nakilala si Francis Magalona, ang \"Master Rapper\", sa buong bansa dahil sa mga awiting rap tulad ng \"Mga Kababayan Ko\" na nag-iwan ng aral tungkol sa pagmamahal sa bayan at pagiging Pilipino. Paano nakatulong ang kaniyang talento sa kultura ng ating komunidad?", c: ["Ginamit niya ang musika upang ipagmalaki ang kulturang Pilipino at magbigay ng inspirasyon sa mga kabataan.","Pinasikat niya ang awiting Pilipino."], why: "Ipinagmalaki niya ang pagiging Pilipino sa kaniyang musika." },
+      { r: 1, q: "Mas gustong maglaro ng cellphone ang mga bata kaysa sumali sa pagdiriwang sa kanilang komunidad at salo-salo ng pamilya. Tama ba ang kanilang ginagawa?", c: ["Hindi po, dahil ang paglahok sa mga tradisyon at pagdiriwang ng pamilya at komunidad ay tumutulong upang mapanatili nating buhay ang ating kultura.","Opo, dahil mas makabago at mas masaya ang maglaro sa cellphone."], why: "Ang paglahok sa tradisyon ay nagpapanatili ng kultura." },
+      { r: 1, q: "May bisitang darating sa komunidad nina Jake. Alin ang pinakamagandang ipakita sa kanila upang maging \"proud\" sina Jake sa kultura nila?", c: ["Mga batang nagsasayaw ng tinikling","Isang batang naglalaro ng maraming laruang kotse, tren at robot"], why: "Ang tinikling ay katutubong sayaw ng mga Pilipino." },
+      { r: 1, q: "May street dance parade sa inyong komunidad bilang bahagi ng inyong kapistahan. Ano ang pinakamainam mong gawin upang maipakita ang pagpapahalaga sa inyong kultura?", c: ["Manood ng pagtatanghal at masayang pumalakpak para sa mga nagtatanghal.","Manatili sa loob ng bahay at maglaro na lamang ng video games."], why: "Ang pakikiisa sa pista ay pagpapahalaga sa kultura." },
+      { r: 1, q: "Alin sa mga sitwasyon ang NAGPAPAKITA ng tamang pagsusuri at pagpapahalaga sa mga tradisyong Pilipino?", c: ["Ang pagmamano at pagpapakita ng paggalang sa nakatatanda.","Ang pagbalewala sa tradisyon para sa paglalaro ng cellphone."], why: "Ang pagmamano ay paggalang sa nakatatanda." }
     ]
   },
   {
@@ -465,6 +516,63 @@ window.SUBJECTS = [
       { q: "Your hair is messy after waking up. What do you use?", c: ["comb", "towel", "nail cutter", "mouthwash"], why: "A comb neatens the hair." },
       { q: "Mouthwash is used to rinse the mouth.", tf: true, c: ["True", "False"], why: "Mouthwash rinses the mouth and freshens breath." },
       { q: "We use shampoo to brush our teeth.", tf: true, c: ["False", "True"], why: "Shampoo is for hair. Toothpaste is for teeth." }
+    ]
+  }
+];
+
+// Teachers' exam pointers (shown on the Exam pointers screen).
+window.TIPS = [
+  {
+    "subj": "Filipino",
+    "title": "Filipino 2: Ikalawang Trimestral na Pagsusulit",
+    "items": [
+      "Aralin 2.1 Pangngalan: Kategorya at Uri, Kasarian, at Uri ng Pambalana (kongkreto, di-kongkreto, lansakan)",
+      "Aralin 2.2 Panghalip Panao: ako, ko, akin, kami, atin / ikaw, ka, mo, kayo, inyo / siya, niya, kaniya, sila, nila",
+      "Aralin 2.3 Pang-uri",
+      "Aralin 2.4 Pandiwa",
+      "Aralin 2.5 Pangungusap: Mga Pantukoy (Ang, Ang mga, Si, Sina) at Uri ng Pangungusap (Pakiusap at Pautos)"
+    ],
+    "spam": [
+      [
+        "S",
+        "Simula sa MALAKING TITIK"
+      ],
+      [
+        "P",
+        "Palaging may SIMUNO at PANAGURI"
+      ],
+      [
+        "A",
+        "Angkop ang BANTAS"
+      ],
+      [
+        "M",
+        "May wastong GRAMATIKA"
+      ]
+    ],
+    "note": "Sa pagsusulit: kuhanin ang kuwaderno at lapis, isulat ang titik ng tamang sagot, at bumuo ng pangungusap mula sa larawan at uri ng pangungusap na ibibigay."
+  },
+  {
+    "subj": "Math",
+    "title": "Mathematics: Pointers for Review",
+    "items": [
+      "Lesson 2.1: Subtraction of whole numbers with or without regrouping, and problem solving",
+      "Lesson 2.2A: Odd and even numbers",
+      "Lesson 2.2B: Increasing and decreasing patterns",
+      "Lesson 2.3: Multiplication by 2, 3, 4, 5 and 10",
+      "Lesson 2.4: Interpreting data and comparing pictographs with a scale",
+      "Lesson 2.5: Dividing numbers by 2, 3, 4, 5 and 10"
+    ]
+  },
+  {
+    "subj": "AP",
+    "title": "Araling Panlipunan: Balik-aral para sa Ikalawang Trimester",
+    "items": [
+      "Kultura: ang paraan ng pamumuhay ng mga tao sa isang komunidad",
+      "Kulturang materyal: nakikita, nahahawakan at gawa ng tao (bahay, damit, gadget, pagkain)",
+      "Kulturang di-materyal: nakikita, naririnig, nararamdaman pero hindi nahahawakan (pagmamano, po at opo, pagdarasal)",
+      "Mandaluyong: Lavandero Festival, Via Crucis ng Namayan, Senakulo sa Barangka, Francis Magalona",
+      "Pagbabago at pag-unlad ng kultura: malls, Ortigas, matataas na gusali; ang pagmamano at po at opo ay nanatili"
     ]
   }
 ];

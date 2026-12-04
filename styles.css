@@ -210,3 +210,11 @@ button { font: inherit; cursor: pointer; }
 
 .breakdown { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 6px 0 14px; }
 .breakdown div { background: #fff6d6; border: 2px solid #f2b51c; border-radius: 12px; padding: 6px 12px; font-weight: 700; }
+
+.passage { background: #fff8d6; border: 3px dashed var(--ink); border-radius: 14px; padding: 10px 12px; margin: 4px 0 10px; font-size: 1.05rem; line-height: 1.45; }
+.tipcard ul { margin: 8px 0 0 1.1em; padding: 0; line-height: 1.5; }
+.tipcard li { margin: 4px 0; }
+.spam { margin-top: 12px; background: #fff8d6; border: 3px solid var(--ink); border-radius: 14px; padding: 10px 12px; }
+.spam div { margin-top: 4px; }
+.spam .big { display: inline-block; width: 1.6em; font-family: "Baloo 2", sans-serif; font-size: 1.4rem; color: #e0483e; font-weight: 800; }
+.tipnote { margin: 10px 0 0; font-style: italic; }
