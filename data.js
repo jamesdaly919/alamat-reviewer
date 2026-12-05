@@ -159,7 +159,17 @@ window.SUBJECTS = [
       { r: 1, q: "Larawan: magkakaibigang naglalaro ng basketball. Aling pangungusap ang gumamit ng tamang pandiwa kaugnay ng larawan?", c: ["Naglalaro ng bola ang magkakaibigan.","Nagluluto ng pagkain ang mga bata.","Nagdidilig ng halaman si Tatay.","Nagbabasa ng kuwento si Nanay."], why: "Sa larawan, naglalaro ng bola ang magkakaibigan." },
       { q: "Alin ang pangungusap na PAKIUSAP?", c: ["Pakiabot po ang aking lapis.", "Iabot mo ang lapis.", "Isara mo ang pinto.", "Kunin mo ang aklat."], why: "Ang pakiusap ay magalang at gumagamit ng paki- o po." },
       { q: "Alin ang pangungusap na PAUTOS?", c: ["Isara mo ang pinto.", "Pakisara po ang pinto.", "Maaari po bang isara ang pinto?", "Pakiabot po ang aklat."], why: "Ang pautos ay nag-uutos nang tuwiran, walang paki- o po." },
-      { q: "Aling pantukoy ang ginagamit sa pangalan ng DALAWA O HIGIT pang tao?", c: ["Sina", "Si", "Ang", "Ang mga"], why: "Sina ang pantukoy para sa dalawa o higit pang pangalan ng tao, gaya ng Sina Ana at Ella." }
+      { q: "Aling pantukoy ang ginagamit sa pangalan ng DALAWA O HIGIT pang tao?", c: ["Sina", "Si", "Ang", "Ang mga"], why: "Sina ang pantukoy para sa dalawa o higit pang pangalan ng tao, gaya ng Sina Ana at Ella." },
+      // Maikling Pagsusulit blg. 2.1
+      { r: 1, q: "Alin sa sumusunod ang halimbawa ng pangngalang pantangi?", c: ["Gng. Vilma","aklat","guro","paaralan"], why: "Ang Gng. Vilma ay tiyak na pangalan ng tao." },
+      { r: 1, q: "Anong kategorya ng pangngalan ang salitang \"aso\"?", c: ["hayop","bagay","lugar","tao"], why: "Ang aso ay hayop." },
+      { r: 1, q: "Alin sa sumusunod ang halimbawa ng pangngalang pambalana?", c: ["tsinelas","Mandaluyong","Mongol","Toyota"], why: "Ang tsinelas ay karaniwang pangalan. Ang iba ay tiyak na pangalan (pantangi)." },
+      { r: 1, q: "Anong kategorya ng salitang may salungguhit? \"Pumunta kami sa BORACAY noong nakaraang buwan.\"", c: ["lugar","bagay","pangyayari","tao"], why: "Ang Boracay ay isang lugar." },
+      { r: 1, q: "Anong kasarian ng pangngalang may salungguhit? \"Binigyan ako ng regalo ng aking NINANG noong aking kaarawan.\"", c: ["Pambabae","Panlalaki","Di-tiyak","Walang kasarian"], why: "Ang ninang ay babae, kaya pambabae." },
+      { r: 1, q: "Anong kasarian ng pangngalang may salungguhit? \"Bumili si Nanay Emma ng bagong MESA para sa aming bagong bahay.\"", c: ["Walang kasarian","Panlalaki","Pambabae","Di-tiyak"], why: "Ang mesa ay bagay, kaya walang kasarian." },
+      { r: 1, q: "Anong kasarian ng pangngalang may salungguhit? \"Ang mga MAG-AARAL ay nakikinig sa kanilang guro.\"", c: ["Di-tiyak","Panlalaki","Pambabae","Walang kasarian"], why: "Ang mag-aaral ay maaaring lalaki o babae, kaya di-tiyak." },
+      { r: 1, q: "Anong kasarian ng pangngalang may salungguhit? \"Si KUYA JAY ang nag-aayos ng aming nasirang bakod.\"", c: ["Panlalaki","Pambabae","Di-tiyak","Walang kasarian"], why: "Si Kuya Jay ay lalaki, kaya panlalaki." },
+      { r: 1, q: "Anong uri ng pangngalang pambalana ang salitang \"pag-ibig\"?", c: ["basal (di-kongkreto)","tahas (kongkreto)","lansakan"], why: "Ang pag-ibig ay damdamin. Hindi ito nahahawakan, kaya basal o di-kongkreto." }
     ]
   },
   {
@@ -345,7 +355,15 @@ window.SUBJECTS = [
       { r: 1, q: "A coconut tree has long roots, while a water lily has broad, flat leaves that float on water. What does this show about plants?", c: ["Plants have different features that help them live in their habitats.", "All plants have the same features.", "Plants do not need water to survive.", "All plants grow in the same habitat."], why: "Each plant has parts that fit where it lives." },
       { r: 1, q: "How do plants help living things survive?", c: ["They provide food and oxygen.", "They make the air dirty.", "They prevent animals from finding food.", "They use up all the water in the environment."], why: "Plants give us food and the oxygen we breathe." },
       { r: 1, q: "Pupils plant trees in their community. How can this help the environment?", c: ["Trees provide shade for people and shelter for animals.", "Trees destroy the homes of animals.", "Trees make the surroundings hotter.", "Trees prevent other plants from growing."], why: "Trees give shade and homes for animals." },
-      { r: 1, q: "Nina's plant has drooping leaves and very dry soil. What should she do?", c: ["Water the plant regularly.", "Stop giving it water.", "Remove all its leaves.", "Keep it inside a dark cabinet."], why: "Dry soil means the plant needs water." }
+      { r: 1, q: "Nina's plant has drooping leaves and very dry soil. What should she do?", c: ["Water the plant regularly.", "Stop giving it water.", "Remove all its leaves.", "Keep it inside a dark cabinet."], why: "Dry soil means the plant needs water." },
+      // Science 2 Quiz #1 (sense organs)
+      { r: 1, q: "What sense organ helps us see colors, shapes, and objects?", c: ["Eyes","Ears","Skin","Tongue"], why: "We see with our eyes." },
+      { r: 1, q: "Peter accidentally gets dust near his eye. He blinks to protect his eye. What part of the eye helps protect it?", c: ["Eyelid","Eyebrows","Eyeball","Eyelashes"], why: "When we blink, the eyelid closes to protect the eye." },
+      { r: 1, q: "Jacob looks at his nose in the mirror. He sees the two openings where air enters and leaves his nose. What are these openings called?", c: ["Nostrils","Olfactory Nerves","Nasal Cavity","Nose hairs"], why: "The two openings of the nose are the nostrils." },
+      { r: 1, q: "Which situation shows how nose hairs help protect our nose?", c: ["Sofia has tiny hairs inside her nose that help catch dust and dirt.","Liam smells delicious pizza. The air enters his nose through small openings.","Miguel breathes in through his nose. The air travels through a pathway inside his nose.","George smells a flower. The scent travels through the space inside his nose."], why: "Nose hairs catch dust and dirt." },
+      { r: 1, q: "Carlo listens carefully while his teacher gives instructions. Which sense organ helps him listen?", c: ["Ears","Nose","Eyes","Skin"], why: "We hear with our ears." },
+      { r: 1, q: "In the picture of the ear, the arrow points to the thin part at the end of the ear canal that vibrates when sound enters. What part of the ear is it?", c: ["Eardrum","Pinna","Ear canal","Cochlea"], why: "The eardrum vibrates when sound waves enter the ear." },
+      { r: 1, q: "Liza tastes a slice of lemon and makes a funny face. What do you think is the taste of lemon?", c: ["Sour","Bitter","Salty","Sweet"], why: "Lemons taste sour." }
     ]
   },
   {
