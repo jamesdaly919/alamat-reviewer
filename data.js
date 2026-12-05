@@ -363,7 +363,10 @@ window.SUBJECTS = [
       { r: 1, q: "Which situation shows how nose hairs help protect our nose?", c: ["Sofia has tiny hairs inside her nose that help catch dust and dirt.","Liam smells delicious pizza. The air enters his nose through small openings.","Miguel breathes in through his nose. The air travels through a pathway inside his nose.","George smells a flower. The scent travels through the space inside his nose."], why: "Nose hairs catch dust and dirt." },
       { r: 1, q: "Carlo listens carefully while his teacher gives instructions. Which sense organ helps him listen?", c: ["Ears","Nose","Eyes","Skin"], why: "We hear with our ears." },
       { r: 1, q: "In the picture of the ear, the arrow points to the thin part at the end of the ear canal that vibrates when sound enters. What part of the ear is it?", c: ["Eardrum","Pinna","Ear canal","Cochlea"], why: "The eardrum vibrates when sound waves enter the ear." },
-      { r: 1, q: "Liza tastes a slice of lemon and makes a funny face. What do you think is the taste of lemon?", c: ["Sour","Bitter","Salty","Sweet"], why: "Lemons taste sour." }
+      { r: 1, q: "Liza tastes a slice of lemon and makes a funny face. What do you think is the taste of lemon?", c: ["Sour","Bitter","Salty","Sweet"], why: "Lemons taste sour." },
+      { r: 1, q: "Which action shows the proper way to care for our tongue?", c: ["Brushing the teeth and tongue regularly.","Eating very hot food right away.","Putting dirty things in the mouth.","Eating lots of candy every day."], why: "Brushing the teeth and tongue keeps the mouth clean." },
+      { r: 1, q: "Which of the following describes what our skin does?", c: ["It helps us feel and protects our body.","It helps us hear sounds around us.","It helps us taste food and make sounds when we speak.","It helps us see and observe the world around us."], why: "The skin lets us feel, and it covers and protects the body." },
+      { r: 1, q: "During P.E. class, Rose runs around the field. She begins to sweat because the weather is hot. Which part of her skin helps produce sweat?", c: ["Sweat Glands","Oil Glands","Fatty tissue","Pores"], why: "Sweat glands make sweat." }
     ]
   },
   {
