@@ -15,6 +15,38 @@
   function starCount(score, total) { const p = score / total; return p >= 0.9 ? 3 : p >= 0.7 ? 2 : p >= 0.5 ? 1 : 0; }
   function stars(n) { return `<span class="stars">${[0, 1, 2].map(i => i < n ? "★" : '<span class="off">★</span>').join("")}</span>`; }
   const isFil = id => id === "filipino" || id === "ap";
+  // Text with [[underlined]] words. With fil, Filipino words get an English hint (hold or hover to see it).
+  const G = window.GLOSS || {};
+  const plain = s => String(s).replace(/\[\[|\]\]/g, "");
+  function fx(s, fil) {
+    return String(s).split(/(\[\[.+?\]\])/).map(part => {
+      const u = /^\[\[.+\]\]$/.test(part), t = u ? part.slice(2, -2) : part;
+      const h = !fil ? esc(t) : t.split(/([A-Za-zÑñ]+(?:-[A-Za-zÑñ]+)*)/).map((w, i) => {
+        const en = i % 2 && G[w.toLowerCase()];
+        return en ? `<span class="w" data-en="${esc(en)}">${esc(w)}</span>` : esc(w);
+      }).join("");
+      return u ? `<u class="ul">${h}</u>` : h;
+    }).join("");
+  }
+  // Word hints: hold a word (touch) or rest the mouse on it to show its English meaning.
+  let tipEl = null, tipTimer = null, tipShown = false;
+  function hideTip() { clearTimeout(tipTimer); if (tipEl) tipEl.remove(); tipEl = null; }
+  function showTip(w) {
+    hideTip(); tipShown = true;
+    tipEl = document.createElement("div"); tipEl.className = "wtip";
+    tipEl.innerHTML = `<b>${esc(w.textContent)}</b> = ${esc(w.dataset.en)}`;
+    document.body.appendChild(tipEl);
+    const r = w.getBoundingClientRect(), t = tipEl.getBoundingClientRect();
+    tipEl.style.left = Math.max(6, Math.min(window.innerWidth - t.width - 6, r.left + r.width / 2 - t.width / 2)) + "px";
+    tipEl.style.top = (r.top - t.height - 8 < 4 ? r.bottom + 8 : r.top - t.height - 8) + window.scrollY + "px";
+    w.classList.add("on"); setTimeout(() => w.classList.remove("on"), 1800);
+  }
+  document.addEventListener("pointerdown", e => { const w = e.target.closest && e.target.closest(".w"); hideTip(); tipShown = false; if (w) tipTimer = setTimeout(() => showTip(w), 450); });
+  document.addEventListener("pointerup", e => { clearTimeout(tipTimer); if (tipShown && e.pointerType !== "mouse") setTimeout(hideTip, 1800); });
+  document.addEventListener("pointerover", e => { if (e.pointerType !== "mouse") return; const w = e.target.closest && e.target.closest(".w"); if (w) { clearTimeout(tipTimer); tipTimer = setTimeout(() => showTip(w), 450); } });
+  document.addEventListener("pointerout", e => { if (e.pointerType === "mouse" && e.target.closest && e.target.closest(".w")) hideTip(); });
+  document.addEventListener("contextmenu", e => { if (e.target.closest && e.target.closest(".w")) e.preventDefault(); });
+  window.addEventListener("scroll", hideTip, { passive: true });
   const cheers = { en: ["Awesome!", "You got it!", "Super!", "Ho ho ho, correct!", "Brilliant!"], fil: ["Magaling!", "Tama!", "Ang galing mo!", "Mahusay!", "Wow, tama!"] };
   const oops = { en: ["Almost! Let's learn it.", "Nice try!", "Oops! Here's the answer."], fil: ["Muntik na!", "Subukan muli sa susunod!", "Okay lang, matuto tayo!"] };
   const pick = a => a[Math.floor(Math.random() * a.length)];
@@ -219,18 +251,18 @@
           <div class="guide c-${guideKey(q)}" id="guide"><div class="gart">${g.svg}</div><div><div class="name">${esc(g.name)}</div>
             <div class="bubble" id="say">${quiz.subj.id === "big" ? esc(q.sname) + " question!" : (fil ? "Kaya mo 'yan!" : "You can do it!")}</div></div></div>
           <div>
-            ${q.p ? `<div class="passage"><b>${fil ? "Basahin:" : "Read:"}</b> ${esc(q.p)}</div>` : ""}<div class="question">${esc(q.q)}</div>
+            ${q.p ? `<div class="passage"><b>${fil ? "Basahin:" : "Read:"}</b> ${fx(q.p, fil)}</div>` : ""}<div class="question">${fx(q.q, fil)}</div>${fil ? `<div class="hint">Hold a word to see it in English.</div>` : ""}
             <button class="speak" id="speak">🔊 Read to me</button>
             <div class="choices ${q.tf ? "tfrow" : ""}" style="margin-top:12px">
-              ${q.order.map((c, k) => `<button class="choice" data-c="${esc(c)}">${q.tf ? "" : `<span class="key">${keys[k]}</span>`}<span>${esc(c)}</span></button>`).join("")}
+              ${q.order.map((c, k) => `<button class="choice" data-c="${esc(c)}">${q.tf ? "" : `<span class="key">${keys[k]}</span>`}<span>${fx(c, fil)}</span></button>`).join("")}
             </div>
             <div id="fb"></div>
           </div>
         </div>
       </div>`;
     document.getElementById("quit").onclick = () => { if ("speechSynthesis" in window) speechSynthesis.cancel(); home(); };
-    document.getElementById("speak").onclick = () => speak((q.p ? q.p + " " : "") + q.q + ". " + q.order.join(", "), fil);
-    app.querySelectorAll(".choice").forEach(b => b.onclick = () => answer(b, q));
+    document.getElementById("speak").onclick = () => speak(plain((q.p ? q.p + " " : "") + q.q + ". " + q.order.join(", ")), fil);
+    app.querySelectorAll(".choice").forEach(b => b.onclick = () => { if (tipShown) { tipShown = false; return; } hideTip(); answer(b, q); });
     window.scrollTo(0, 0);
   }
 
@@ -249,7 +281,7 @@
     const last = quiz.i === quiz.items.length - 1;
     document.getElementById("fb").innerHTML = `
       <div class="feedback ${ok ? "good" : "bad"}">
-        <b>${ok ? "✓ Correct!" : "The answer is: " + esc(q.answer)}</b><br>${esc(q.why)}
+        <b>${ok ? "✓ Correct!" : "The answer is: " + fx(q.answer, fil)}</b><br>${fx(q.why, fil)}
       </div>
       <div class="next"><button class="btn ${ok ? "green" : "red"}" id="next">${last ? "See my stars ★" : "Next ➜"}</button></div>`;
     const nx = document.getElementById("next");
@@ -279,7 +311,7 @@
           <button class="btn ghost" id="home">All subjects</button>
         </div>
         ${quiz.wrong.length ? `<div class="review"><h3>Let's review these</h3>${quiz.wrong.map(q => `
-          <div class="item"><div>${esc(q.q)}</div><div class="ans">✓ ${esc(q.answer)}</div><div>${esc(q.why)}</div></div>`).join("")}</div>` : ""}
+          <div class="item"><div>${fx(q.q, isFil(q.sid))}</div><div class="ans">✓ ${fx(q.answer, isFil(q.sid))}</div><div>${fx(q.why, isFil(q.sid))}</div></div>`).join("")}</div>` : ""}
       </div>`;
     if (st >= 2) burst(document.querySelector("#rguide .gart"), true);
     document.getElementById("again").onclick = () => start(id);

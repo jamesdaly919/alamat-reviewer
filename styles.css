@@ -218,3 +218,11 @@ button { font: inherit; cursor: pointer; }
 .spam div { margin-top: 4px; }
 .spam .big { display: inline-block; width: 1.6em; font-family: "Baloo 2", sans-serif; font-size: 1.4rem; color: #e0483e; font-weight: 800; }
 .tipnote { margin: 10px 0 0; font-style: italic; }
+
+.question .ul, .passage .ul, .choice .ul { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; font-weight: 800; }
+u.ul { font-weight: 800; }
+.w { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; border-radius: 6px; cursor: help; }
+.w.on { background: #ffe58a; }
+.hint { font-size: .85rem; opacity: .7; margin: -8px 0 6px; }
+.wtip { position: absolute; z-index: 1000; background: #1d1a2e; color: #fff; padding: 7px 11px; border-radius: 12px; font-size: 1rem; max-width: 280px; box-shadow: 0 4px 14px rgba(0,0,0,.3); pointer-events: none; }
+.wtip b { color: #ffe58a; }
